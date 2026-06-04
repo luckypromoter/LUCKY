@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUCKY PROMOTER ART</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#020617;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.logo{
+font-size:1.8rem;
+font-weight:bold;
+color:#00d4ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00d4ff;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.6),
+rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1400');
+background-size:cover;
+}
+
+.hero h1{
+font-size:4rem;
+animation:fadeIn 2s;
+}
+
+.hero p{
+margin:20px 0;
+font-size:1.2rem;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:#00d4ff;
+color:white;
+border-radius:30px;
+text-decoration:none;
+}
+
+.section{
+padding:80px 8%;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+font-size:2.5rem;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1e293b;
+border-radius:15px;
+overflow:hidden;
+transition:.4s;
+box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card i{
+font-size:2rem;
+padding:15px;
+color:#00d4ff;
+}
+
+.card h3{
+padding:10px;
+}
+
+.card p{
+padding:0 10px 20px;
+}
+
+.upload-box,
+.auth-box,
+.payment-box,
+.contact-box{
+max-width:700px;
+margin:auto;
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+}
+
+input,
+textarea,
+button{
+width:100%;
+padding:14px;
+margin-top:10px;
+border:none;
+border-radius:10px;
+}
+
+button{
+background:#00d4ff;
+color:white;
+cursor:pointer;
+font-weight:bold;
+}
+
+.preview{
+margin-top:20px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.preview img,
+.preview video{
+width:100%;
+border-radius:10px;
+}
+
+.client{
+background:#334155;
+padding:15px;
+margin-bottom:10px;
+border-radius:10px;
+}
+
+footer{
+background:#020617;
+padding:30px;
+text-align:center;
+}
+
+.socials a{
+font-size:2rem;
+color:white;
+margin:0 10px;
+transition:.3s;
+}
+
+.socials a:hover{
+color:#00d4ff;
+}
+
+.floating{
+position:fixed;
+font-size:2rem;
+opacity:.2;
+animation:float 5s infinite;
+}
+
+.note{
+left:10%;
+top:20%;
+}
+
+.palette{
+right:10%;
+top:30%;
+}
+
+.videoicon{
+left:15%;
+bottom:20%;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-20px);
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="floating note">
+<i class="fas fa-music"></i>
+</div>
+
+<div class="floating palette">
+<i class="fas fa-palette"></i>
+</div>
+
+<div class="floating videoicon">
+<i class="fas fa-video"></i>
+</div>
+
+<header>
+
+<div class="logo">
+<i class="fas fa-palette"></i>
+CreativeHub
+</div>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#upload">Upload</a>
+<a href="#signin">Sign In</a>
+<a href="#clients">Clients</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Creative Marketplace</h1>
+
+<p>
+Sell Drawings, Videos, Songs, ICT Services and Artworks
+</p>
+
+<a href="#services" class="btn">
+Explore
+</a>
+
+</div>
+
+</section>
+
+<section class="section" id="services">
+
+<h2>Our Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<i class="fas fa-pencil-ruler"></i>
+<img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600">
+<h3>Drawings</h3>
+<p>Professional artworks and illustrations.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-video"></i>
+<img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600">
+<h3>Videos</h3>
+<p>Video production and editing.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-music"></i>
+<img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600">
+<h3>Music</h3>
+<p>Original songs and beats.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-laptop-code"></i>
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600">
+<h3>ICT</h3>
+<p>Software and technology services.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="upload">
+
+<h2>Upload Content</h2>
+
+<div class="upload-box">
+
+<input type="file" id="imageUpload" accept="image/*">
+
+<input type="file" id="videoUpload" accept="video/*">
+
+<input type="file" id="audioUpload" accept="audio/*">
+
+<button>
+Upload Content
+</button>
+
+<div class="preview" id="preview"></div>
+
+</div>
+
+</section>
+
+<section class="section" id="signin">
+
+<h2>Phone Number Login</h2>
+
+<div class="auth-box">
+
+<input type="tel"
+placeholder="Enter Phone Number">
+
+<button>
+Request OTP
+</button>
+
+<input type="text"
+placeholder="Enter OTP">
+
+<button>
+Sign In
+</button>
+
+</div>
+
+</section>
+
+<section class="section" id="clients">
+
+<h2>Client Directory</h2>
+<div class="client">
+Hirwa warakoze- +250793415040
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Send Money</h2>
+
+<div class="payment-box">
+
+<input type="tel"
+placeholder="Recipient Number">
+
+<input type="number"
+placeholder="Amount">
+
+<button>
+Send Money
+</button>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2>Contact</h2>
+
+<div class="contact-box">
+
+<input type="text"
+placeholder="Your Name">
+
+<input type="email"
+placeholder="Email">
+
+<textarea rows="5"
+placeholder="Message"></textarea>
+
+<button>
+Send Message
+</button>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Location</h2>
+
+<p style="text-align:center;">
+Kigali, Rwanda
+</p>
+
+</section>
+
+<footer>
+
+<div class="socials">
+
+<a href="#" target="_blank">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-youtube"></i>
+</a>
+
+</div>
+
+<p>
+© 2026 LUCKY PROMOTER ATR TEL:0792643473/0783471928 FACEBOOK ACCOUNT:I LUCKY PROMOTER
+</p>
+
+</footer>
+
+<script>
+const preview =
+document.getElementById("preview");
+
+document.getElementById("imageUpload")
+.addEventListener("change",function(){
+
+const file=this.files[0];
+
+if(file){
+
+const reader=new FileReader();
+
+reader.onload=function(e){
+
+preview.innerHTML += `
+<img src="${e.target.result}">
+`;
+
+}
+
+reader.readAsDataURL(file);
+
+}
+
+});
+
+document.getElementById("videoUpload")
+.addEventListener("change",function(){
+
+const file=this.files[0];
+
+if(file){
+
+const url=
+URL.createObjectURL(file);
+
+preview.innerHTML += `
+<video controls>
+<source src="${url}">
+</video>
+`;
+
+}
+
+});
+
+document.getElementById("audioUpload")
+.addEventListener("change",function(){
+
+const file=this.files[0];
+
+if(file){
+
+const url=
+URL.createObjectURL(file);
+
+preview.innerHTML += `
+<audio controls>
+<source src="${url}">
+</audio>
+`;
+
+}
+
+});
+</script>
+
+</body>
+</html>
